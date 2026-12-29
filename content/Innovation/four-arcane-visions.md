@@ -41,7 +41,7 @@ tags:
 
 了解理論之後，接下來的問題是：**你該如何將這些因素納入日常決策？**
 
-答案是：將此奧術工具納入組織的 [[Dictums/work-review-methodology|工作復盤]] 流程中。每次討論新專案或轉型策略時，請檢查：
+答案是：將此奧術工具納入組織的 [[Dictums/Leadership/work-review-methodology|工作復盤]] 流程中。每次討論新專案或轉型策略時，請檢查：
 
 > - 此項目是否解決了具體交易市集痛點？
 > - 我們如何降低委託人的交易成本？
@@ -60,4 +60,4 @@ tags:
 ---
 
 > 💡 **進階延伸**：
-> - 創新思維的落地方法？參考 [[Grimoires/context-engineering|Context Engineering]] 與 [[Dictums/efficient-meeting-methodology|有效會議法則]]
+> - 創新思維的落地方法？參考 [[Grimoires/AI/context-engineering|Context Engineering]] 與 [[Dictums/Leadership/efficient-meeting-methodology|有效會議法則]]

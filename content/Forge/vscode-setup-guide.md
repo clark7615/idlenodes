@@ -118,6 +118,6 @@ brew install --cask font-fira-code
 
 > 💡 **延伸閱讀**：
 > - 想了解 IntelliJ IDEA 的設定建議？參考 [[Forge/intellij-idea-settings|IntelliJ IDEA 設定建議]]
-> - 想了解 Git 配置？參考 [[Grimoires/git-configuration|Git 配置秘笈]]
+> - 想了解 Git 配置？參考 [[Grimoires/Backend/git-configuration|Git 配置秘笈]]
 > - 兩種 IDE 的設定可以保持一致性，讓你在不同開發環境中都有相同的體驗。
 

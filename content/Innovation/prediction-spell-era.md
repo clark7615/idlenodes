@@ -53,8 +53,8 @@ tags:
 
 ## 三、技術與決策的結合
 
-- **咒語刻印術 (Prompt Engineering)**：學習如何與這個「第二大腦」對話，請參考 [[Grimoires/gpt-prompt-engineering|GPT Prompt Engineering 實戰指南]] 與 [[Grimoires/prompt-framework-techniques|Prompt 框架技術演變]]。
-- **協作編排**：當預測變得複雜，你可能需要 [[Grimoires/multi-agent-orchestration|多代理人編排]] 來處理不同維度的決策任務。
+- **咒語刻印術 (Prompt Engineering)**：學習如何與這個「第二大腦」對話，請參考 [[Grimoires/AI/gpt-prompt-engineering|GPT Prompt Engineering 實戰指南]] 與 [[Grimoires/AI/prompt-framework-techniques|Prompt 框架技術演變]]。
+- **協作編排**：當預測變得複雜，你可能需要 [[Grimoires/AI/multi-agent-orchestration|多代理人編排]] 來處理不同維度的決策任務。
 - **風險控管**：預測咒式決策帶有黑箱風險，必須透過嚴謹的 [[Quests/code-quality-management|程式碼品質管理]] 與測試流程來確保輸出品質。
 
 ### 奧術解讀
@@ -72,6 +72,6 @@ tags:
 ---
 
 > 💡 **進階延伸**：
-> - 在開發階段如何部署預測咒式環境？參考 [[Grimoires/docker-resource-limits|Docker 資源限制與隔離]]
-> - 評估預測數據的可信度？參考 [[Dictums/work-review-methodology|工作復盤：如何從數據挖掘真正的經驗值]]
-> - 與 AI 協作的思維轉變？參考 [[Grimoires/context-engineering|Context Engineering：脈絡工程學]]
+> - 在開發階段如何部署預測咒式環境？參考 [[Grimoires/Backend/docker-resource-limits|Docker 資源限制與隔離]]
+> - 評估預測數據的可信度？參考 [[Dictums/Leadership/work-review-methodology|工作復盤：如何從數據挖掘真正的經驗值]]
+> - 與 AI 協作的思維轉變？參考 [[Grimoires/AI/context-engineering|Context Engineering：脈絡工程學]]

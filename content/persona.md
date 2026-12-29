@@ -49,44 +49,44 @@ tags:
 > *戰鬥用的核心技術能力*
 > 
 > ### 🖥️ 後端魔法 (Backend Magic)
-> - [[Grimoires/pseudocode-guide|📝 術式藍本完整指南]] `Foundation`
-> - [[Grimoires/backend-csd-architecture|📜 奧術核心：後端 CSD 架構法典]] `Passive`
-> - [[Grimoires/java-container-jvm-settings|☕ JVM 強化：容器化位面高效配置]] `Buff`
-> - [[Grimoires/swagger-multi-site-ui|📜 Swagger 多位面傳輸：跨站點 UI 整合法典]] `Utility`
-> - [[Grimoires/newman-cicd-testing|🧪 自動化試煉：Newman & CI/CD 測試祭壇]] `Automation`
+> - [[Grimoires/Backend/pseudocode-guide|📝 術式藍本完整指南]] `Foundation`
+> - [[Grimoires/Backend/backend-csd-architecture|📜 奧術核心：後端 CSD 架構法典]] `Passive`
+> - [[Grimoires/Backend/java-container-jvm-settings|☕ JVM 強化：容器化位面高效配置]] `Buff`
+> - [[Grimoires/Backend/swagger-multi-site-ui|📜 Swagger 多位面傳輸：跨站點 UI 整合法典]] `Utility`
+> - [[Grimoires/Backend/newman-cicd-testing|🧪 自動化試煉：Newman & CI/CD 測試祭壇]] `Automation`
 > 
 > ### 🐳 容器召喚術 (Docker Summoning)
-> - [[Grimoires/docker-resource-limits|🐳 容器禁錮：資源限制方案]]
-> - [[Grimoires/docker-mcp-toolkit|🐳 Docker MCP 召喚術法]]
-> - [[Grimoires/intellij-devcontainer-guide|🏗️ 魔法工坊配置：DevContainer 實戰教學]]
+> - [[Grimoires/Backend/docker-resource-limits|🐳 容器禁錮：資源限制方案]]
+> - [[Grimoires/Backend/docker-mcp-toolkit|🐳 Docker MCP 召喚術法]]
+> - [[Grimoires/Backend/intellij-devcontainer-guide|🏗️ 魔法工坊配置：DevContainer 實戰教學]]
 > 
 > ### 🤖 人工智慧 (AI Mastery)
-> - [[Grimoires/ai-fundamentals|🔮 AI 基礎奧義：從判別到生成的進化之路]]
-> - [[Grimoires/llm-guide|📖 大語言模型圖鑑：LLM 的奧秘與運作機制]]
-> - [[Grimoires/ai-agent-summoning|🤖 AI Agent 召喚術：從預測之靈到行動先知]]
-> - [[Grimoires/ai-prompts-guide|📜 咒語鑄造術：AI 提示詞的完全施法指南]]
-> - [[Grimoires/gpt-prompt-engineering|🤖 AI 與提示詞工程學：高效使用 GPT 的策略]]
-> - [[Grimoires/context-engineering|🧠 Context Engineering：設計 AI 認知邊界的教學指南]]
-> - [[Grimoires/harness-engineering|⚙️ Harness Engineering (治理工程)]]
-> - [[Grimoires/multi-agent-orchestration|🤖 多 Agent 協作模式：主從、執行緒、跨部門、工作流]]
+> - [[Grimoires/AI/ai-fundamentals|🔮 AI 基礎奧義：從判別到生成的進化之路]]
+> - [[Grimoires/AI/llm-guide|📖 大語言模型圖鑑：LLM 的奧秘與運作機制]]
+> - [[Grimoires/AI/ai-agent-summoning|🤖 AI Agent 召喚術：從預測之靈到行動先知]]
+> - [[Grimoires/AI/ai-prompts-guide|📜 咒語鑄造術：AI 提示詞的完全施法指南]]
+> - [[Grimoires/AI/gpt-prompt-engineering|🤖 AI 與提示詞工程學：高效使用 GPT 的策略]]
+> - [[Grimoires/AI/context-engineering|🧠 Context Engineering：設計 AI 認知邊界的教學指南]]
+> - [[Grimoires/AI/harness-engineering|⚙️ Harness Engineering (治理工程)]]
+> - [[Grimoires/AI/multi-agent-orchestration|🤖 多 Agent 協作模式：主從、執行緒、跨部門、工作流]]
 
 > [!abstract]- **被動技能 (Passive Skills)**
 > *永久提升角色素質的知識*
 > 
 > ### 🤝 向上管理 (Upward Management)
-> - [[Dictums/smart-principles|🎯 SMART 符文：精準目標的五重定義]]
-> - [[Dictums/art-principles|🎨 ART 藝術：任務規劃的不可能三角]]
-> - [[Dictums/strategic-anger-communication|⚖️ 憤怒的外交：戰術性情緒運用術式]]
+> - [[Dictums/Workplace/smart-principles|🎯 SMART 符文：精準目標的五重定義]]
+> - [[Dictums/Workplace/art-principles|🎨 ART 藝術：任務規劃的不可能三角]]
+> - [[Dictums/Workplace/strategic-anger-communication|⚖️ 憤怒的外交：戰術性情緒運用術式]]
 > 
 > ### 🏢 企業與專案管理 (Enterprise Management)
-> - [[Dictums/scrum-agile-framework|🛡️ Scrum 敏捷戰法：團隊協作的古老契約]]
-> - [[Dictums/efficient-meeting-methodology|🔮 高效會議術：精神鏈接與共鳴]]
-> - [[Dictums/cross-department-project-obstacles|🏰 跨部門推進項目：破除結界障礙]]
-> - [[Dictums/eight-types-of-employees|⚓ 職業錨：探索僕從的八種核心天賦]]
-> - [[Dictums/managing-post-2000s-employees|🏔️ 管理新世代隨從：Z 世代的魔法契約]]
-> - [[Dictums/leadership-time-management|⏳ 領袖時間管理：四象限資源分配術]]
-> - [[Dictums/effective-conversations|🌱 GROW 實戰：對話轉化為成果的咒語]]
-> - [[Dictums/work-review-methodology|🛡️ 戰鬥復盤：記憶萃取與經驗值獲得]]
+> - [[Dictums/Leadership/scrum-agile-framework|🛡️ Scrum 敏捷戰法：團隊協作的古老契約]]
+> - [[Dictums/Leadership/efficient-meeting-methodology|🔮 高效會議術：精神鏈接與共鳴]]
+> - [[Dictums/Leadership/cross-department-project-obstacles|🏰 跨部門推進項目：破除結界障礙]]
+> - [[Dictums/Workplace/eight-types-of-employees|⚓ 職業錨：探索僕從的八種核心天賦]]
+> - [[Dictums/Workplace/managing-post-2000s-employees|🏔️ 管理新世代隨從：Z 世代的魔法契約]]
+> - [[Dictums/Leadership/leadership-time-management|⏳ 領袖時間管理：四象限資源分配術]]
+> - [[Dictums/Leadership/effective-conversations|🌱 GROW 實戰：對話轉化為成果的咒語]]
+> - [[Dictums/Leadership/work-review-methodology|🛡️ 戰鬥復盤：記憶萃取與經驗值獲得]]
 
 > [!tip]- **生產技能 (Crafting & Knowledge)**
 > *用於創造與輔助的技能*
@@ -108,8 +108,6 @@ tags:
 > ### 📢 吟遊詩人 (Marketing)
 > - [[Artifice/personal-branding-management|🏰 個人品牌勇者傳：形象管理實戰 RPG 手冊]]
 > 
-> ### 🧠 智慧導引 (AI Prompting)
-> - [[SageTower/generative-ai-prompting|生成式 AI 與提示工程]]
 > 
 > ### 💡 數位創新 (Digital Innovation)
 > - [[Innovation/four-arcane-visions|💡 四重奧術視界：冒險工會的創新黃金法則]]
@@ -124,14 +122,14 @@ tags:
 
 |    欄位    | 裝備名稱                                               | 效果            |
 | :------: | -------------------------------------------------- | ------------- |
-| **主手武器** | [[Grimoires/ai-agent-summoning\|🤖 奧術人偶召喚術：從預測之靈到行動先知]] | 整體工作效率 +100% |
-| **副手武器** | [[Grimoires/harness-engineering\|⚙️ Harness Engineering：約束 AI 代理人的基礎設施]] | 奧術人偶調度能力 +30% |
-|  **飾品**  | [[Grimoires/docker-resource-limits\|🐳 容器禁錮：Docker 資源限制方案]] | 容器穩定 +100% |
-| **任務道具** | [[Grimoires/java-container-jvm-settings\|☕ JVM 強化：Java Container 高效設置法]] | 容器效能提升 |
-|  **卷軸**  | [[Grimoires/newman-cicd-testing\|🧪 自動化試煉：Newman & CI/CD 測試祭壇]] | 自動化驗證 |
+| **主手武器** | [[Grimoires/AI/ai-agent-summoning\|🤖 奧術人偶召喚術：從預測之靈到行動先知]] | 整體工作效率 +100% |
+| **副手武器** | [[Grimoires/AI/harness-engineering\|⚙️ Harness Engineering：約束 AI 代理人的基礎設施]] | 奧術人偶調度能力 +30% |
+|  **飾品**  | [[Grimoires/Backend/docker-resource-limits\|🐳 容器禁錮：Docker 資源限制方案]] | 容器穩定 +100% |
+| **任務道具** | [[Grimoires/Backend/java-container-jvm-settings\|☕ JVM 強化：Java Container 高效設置法]] | 容器效能提升 |
+|  **卷軸**  | [[Grimoires/Backend/newman-cicd-testing\|🧪 自動化試煉：Newman & CI/CD 測試祭壇]] | 自動化驗證 |
 | **攜帶物品** | [[Artifice/toy-box\|🎁 先知的寶物珍藏：傳奇前端套件與 AI 卷軸]] | 無 |
 | **攜帶物品** | [[Artifice/obsidian-plugins\|📜 儀式用具：Obsidian 神兵套件]] | 無 |
-| **攜帶物品** | [[Grimoires/git-configuration\|📜 版本控制咒語：Git 配置秘笈]] | 版本控制安全性 +100% |
+| **攜帶物品** | [[Grimoires/Backend/git-configuration\|📜 版本控制咒語：Git 配置秘笈]] | 版本控制安全性 +100% |
 
 ---
 > [!quote] 角色語錄

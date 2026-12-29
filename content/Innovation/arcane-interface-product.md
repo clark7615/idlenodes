@@ -42,9 +42,9 @@ tags:
 
 要打造可獲利的魔力接口，奧術架構必須具備以下能力：
 
-- **穩定性與可觀測性**：參考 [[Grimoires/newman-cicd-testing|Newman CICD 測試架構]]，確保魔力接口的穩定性，這是產品化的基礎契約。
-- **架構設計**：設計時需考慮解耦，參考 [[Grimoires/backend-csd-architecture|後端架構的解構與重組]]，確保魔力接口能隨業務需求彈性擴展。
-- **生態圈參與**：參考 [[Grimoires/harness-engineering|Harness Engineering]]，規劃魔力接口的發布與維護流程，降低外部奧術工匠的接入成本。
+- **穩定性與可觀測性**：參考 [[Grimoires/Backend/newman-cicd-testing|Newman CICD 測試架構]]，確保魔力接口的穩定性，這是產品化的基礎契約。
+- **架構設計**：設計時需考慮解耦，參考 [[Grimoires/Backend/backend-csd-architecture|後端架構的解構與重組]]，確保魔力接口能隨業務需求彈性擴展。
+- **生態圈參與**：參考 [[Grimoires/AI/harness-engineering|Harness Engineering]]，規劃魔力接口的發布與維護流程，降低外部奧術工匠的接入成本。
 
 ### 奧術解讀
 
@@ -60,7 +60,7 @@ tags:
 
 - 關注 **奧術工匠活躍度 (Developer Adoption)**。
 - 計算 **魔力接口的委託人終身價值 (API LTV)**。
-- 定期透過 [[Dictums/work-review-methodology|工作復盤]] 檢視奧術工匠生態與預期獲利是否對齊。
+- 定期透過 [[Dictums/Leadership/work-review-methodology|工作復盤]] 檢視奧術工匠生態與預期獲利是否對齊。
 
 ### 奧術解讀
 
@@ -77,6 +77,6 @@ tags:
 ---
 
 > 💡 **進階延伸**：
-> - 前端如何與 API 高效對接？參考 [[Grimoires/swagger-multi-site-ui|Swagger 多站點 UI 設計]]
-> - 部署 API 的環境規範？參考 [[Grimoires/intellij-devcontainer-guide|IntelliJ DevContainer 配置實踐]]
-> - 如何確保 API 傳輸的安全與品質？參考 [[Grimoires/git-configuration|Git 配置與工作流最佳實踐]]
+> - 前端如何與 API 高效對接？參考 [[Grimoires/Backend/swagger-multi-site-ui|Swagger 多站點 UI 設計]]
+> - 部署 API 的環境規範？參考 [[Grimoires/Backend/intellij-devcontainer-guide|IntelliJ DevContainer 配置實踐]]
+> - 如何確保 API 傳輸的安全與品質？參考 [[Grimoires/Backend/git-configuration|Git 配置與工作流最佳實踐]]

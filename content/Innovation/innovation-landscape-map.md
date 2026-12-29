@@ -58,8 +58,8 @@ tags:
 
 將此工具與你的知識庫連結，能幫助決策更具備實踐深度：
 
-- **資源配置建議**：在執行復盤時，對照 [[Dictums/scrum-agile-framework|Scrum Agile 框架]]。對於「例行式創新」，敏捷可以優化產出流暢度；但對於「結構性創新」，敏捷更應側重於「探索性研發 (Spikes)」的實驗。
-- **研發戰略**：若你正在進行複雜的系統構建，可參考 [[Grimoires/multi-agent-orchestration|多代理人編排]] 來加速「激進式創新」中高密度的實驗節奏。
+- **資源配置建議**：在執行復盤時，對照 [[Dictums/Leadership/scrum-agile-framework|Scrum Agile 框架]]。對於「例行式創新」，敏捷可以優化產出流暢度；但對於「結構性創新」，敏捷更應側重於「探索性研發 (Spikes)」的實驗。
+- **研發戰略**：若你正在進行複雜的系統構建，可參考 [[Grimoires/AI/multi-agent-orchestration|多代理人編排]] 來加速「激進式創新」中高密度的實驗節奏。
 
 ### 奧術解讀
 
@@ -74,4 +74,4 @@ tags:
 ---
 
 > 💡 **進階延伸**：
-> - 創新策略必須由上而下清晰定義：創新如何創造價值？我們如何獲取該價值的份額？請參考 [[Dictums/smart-principles|SMART 原則]] 來設定創新項目的關鍵目標
+> - 創新策略必須由上而下清晰定義：創新如何創造價值？我們如何獲取該價值的份額？請參考 [[Dictums/Workplace/smart-principles|SMART 原則]] 來設定創新項目的關鍵目標

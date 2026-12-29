@@ -158,4 +158,4 @@ tags:
 > - 保險規劃的基本原則？參考 [[Finance/insurance-planning-basics|保險結界：守護財富的最後防線]]
 > - 如何設定理財目標？參考 [[Finance/financial-planning-steps|金幣守護術：個人理財的七重結界]]
 > - 了解不同生命階段的理財策略？參考 [[Finance/life-cycle-finance|生命週期：六大階段的理財路線圖]]
-> - 定期檢視理財進度？參考 [[Finance/work-review-methodology|工作復盤：經驗值獲取與持續優化]]
+> - 定期檢視理財進度？參考 [[Dictums/Leadership/work-review-methodology|工作復盤：經驗值獲取與持續優化]]

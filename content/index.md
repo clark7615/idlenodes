@@ -32,25 +32,29 @@ tags:
 > - [[Quests/code-quality-management|🔍 冒險者自我守護：SonarQube 品質監控系統]]
 > - [[Quests/internal-learning-system|🏗️ 公會知識傳承結界：企業內訓系統部署]]
 
-> [!BOOK] 📖 奧術法典 (Arcane Spellbook)
-> *核心技術魔法：後端奧術、AI 掌控與容器召喚術。*
-> - [[Grimoires/pseudocode-guide|📝 術式藍本完整指南：從入門到實戰]]
-> - [[Grimoires/ai-fundamentals|🔮 AI 基礎奧義：從判別到生成的進化之路]]
-> - [[Grimoires/llm-guide|📖 大語言模型圖鑑：LLM 的奧秘與運作機制]]
-> - [[Grimoires/ai-agent-summoning|🤖 AI Agent 召喚術：從預測之靈到行動先知]]
-> - [[Grimoires/ai-prompts-guide|📜 咒語鑄造術：AI 提示詞的完全施法指南]]
-> - [[Grimoires/gpt-prompt-engineering|🤖 AI 與提示詞工程學：高效使用 GPT 的策略]]
-> - [[Grimoires/context-engineering|🧠 Context Engineering：設計 AI 認知邊界的教學指南]]
-> - [[Grimoires/harness-engineering|⚙️ Harness Engineering (治理工程)]]
-> - [[Grimoires/multi-agent-orchestration|🤖 多 Agent 協作模式：主從、執行緒、跨部門、工作流]]
-> - [[Grimoires/backend-csd-architecture|📜 奧術核心：後端 CSD 架構法典]]
-> - [[Grimoires/swagger-multi-site-ui|📜 Swagger 多位面傳輸：跨站點 UI 整合法典]]
-> - [[Grimoires/git-configuration|📜 版本控制咒語：Git 配置秘笈]]
-> - [[Grimoires/docker-mcp-toolkit|🐳 Docker MCP 召喚術法]]
-> - [[Grimoires/docker-resource-limits|🐳 容器禁錮：資源限制方案]]
-> - [[Grimoires/intellij-devcontainer-guide|🏗️ 魔法工坊配置：DevContainer 實戰教學]]
-> - [[Grimoires/java-container-jvm-settings|☕ JVM 強化：容器化位面高效配置]]
-> - [[Grimoires/newman-cicd-testing|🧪 自動化試煉：Newman & CI/CD 測試祭壇]]
+> [!BOOK] 🤖 AI 奧術 (AI Arcana)
+> *AI 掌控與召喚術：從判別到生成、提示詞到多 Agent 協作。*
+> - [[Grimoires/AI/ai-fundamentals|🔮 AI 基礎奧義：從判別到生成的進化之路]]
+> - [[Grimoires/AI/llm-guide|📖 大語言模型圖鑑：LLM 的奧秘與運作機制]]
+> - [[Grimoires/AI/ai-agent-summoning|🤖 AI Agent 召喚術：從預測之靈到行動先知]]
+> - [[Grimoires/AI/ai-prompts-guide|📜 咒語鑄造術：AI 提示詞的完全施法指南]]
+> - [[Grimoires/AI/gpt-prompt-engineering|🤖 AI 與提示詞工程學：高效使用 GPT 的策略]]
+> - [[Grimoires/AI/prompt-framework-techniques|🧠 提示詞結構化框架：深津式與變數式完全教學]]
+> - [[Grimoires/AI/context-engineering|🧠 Context Engineering：設計 AI 認知邊界的教學指南]]
+> - [[Grimoires/AI/harness-engineering|⚙️ Harness Engineering (治理工程)]]
+> - [[Grimoires/AI/multi-agent-orchestration|🤖 多 Agent 協作模式：主從、執行緒、跨部門、工作流]]
+
+> [!BOOK] 📜 後端工程 (Backend Engineering)
+> *後端奧術與容器召喚術：架構、版本控制與自動化試煉。*
+> - [[Grimoires/Backend/pseudocode-guide|📝 術式藍本完整指南：從入門到實戰]]
+> - [[Grimoires/Backend/backend-csd-architecture|📜 奧術核心：後端 CSD 架構法典]]
+> - [[Grimoires/Backend/swagger-multi-site-ui|📜 Swagger 多位面傳輸：跨站點 UI 整合法典]]
+> - [[Grimoires/Backend/git-configuration|📜 版本控制咒語：Git 配置秘笈]]
+> - [[Grimoires/Backend/docker-mcp-toolkit|🐳 Docker MCP 召喚術法]]
+> - [[Grimoires/Backend/docker-resource-limits|🐳 容器禁錮：資源限制方案]]
+> - [[Grimoires/Backend/intellij-devcontainer-guide|🏗️ 魔法工坊配置：DevContainer 實戰教學]]
+> - [[Grimoires/Backend/java-container-jvm-settings|☕ JVM 強化：容器化位面高效配置]]
+> - [[Grimoires/Backend/newman-cicd-testing|🧪 自動化試煉：Newman & CI/CD 測試祭壇]]
 
 > [!DICE] 💡 創新奧術 (Innovation Arcana)
 > *數位時代的商業模式、轉型策略與創新思維。*
@@ -61,21 +65,25 @@ tags:
 > - [[Innovation/arcane-interface-product|🔌 魔力接口即產品：從技術管線到利潤中心]]
 > - [[Innovation/prediction-spell-era|🧠 預測咒式時代：為何占卜能力是工會的第二大腦？]]
 
-> [!SCROLL] 📜 管理敕令 (Arcane Dictums)
-> *管理者的權威敕令：領導統御、組織法則與團隊協作的奧術律法。*
-> - [[Dictums/scrum-agile-framework|🛡️ Scrum 敏捷戰法：團隊協作的古老契約]]
-> - [[Dictums/efficient-meeting-methodology|🔮 高效會議術：精神鏈接與共鳴]]
-> - [[Dictums/cross-department-project-obstacles|🏰 跨部門推進項目：破除結界障礙]]
-> - [[Dictums/leadership-time-management|⏳ 領袖時間管理：四象限資源分配術]]
-> - [[Dictums/effective-conversations|🌱 GROW 實戰：對話轉化為成果的咒語]]
-> - [[Dictums/work-review-methodology|🛡️ 戰鬥復盤：記憶萃取與經驗值獲得]]
-> - [[Dictums/eight-types-of-employees|⚓ 職業錨：探索僕從的八種核心天賦]]
-> - [[Dictums/managing-post-2000s-employees|🏔️ 管理新世代隨從：Z 世代的魔法契約]]
-> - [[Dictums/strategic-anger-communication|⚖️ 憤怒的外交：戰術性情緒運用術式]]
-> - [[Dictums/art-principles|🎨 ART 藝術：任務規劃的不可能三角]]
-> - [[Dictums/company-worth-matrix|🏢 公司價值評估：4 維度 1 矩陣，判斷值不值得拼]]
-> - [[Dictums/smart-principles|🎯 SMART 符文：精準目標的五重定義]]
-> - [[Dictums/workplace-alliances|⚖️ 職場站隊的底層邏輯 — Junior 的生存與選擇框架]]
+> [!SCROLL] 🏰 領導管理 (Leadership)
+> *領導統御與團隊協作的奧術律法：敏捷、會議、跨部門與復盤。*
+> - [[Dictums/Leadership/scrum-agile-framework|🛡️ Scrum 敏捷戰法：團隊協作的古老契約]]
+> - [[Dictums/Leadership/efficient-meeting-methodology|🔮 高效會議術：精神鏈接與共鳴]]
+> - [[Dictums/Leadership/cross-department-project-obstacles|🏰 跨部門推進項目：破除結界障礙]]
+> - [[Dictums/Leadership/leadership-time-management|⏳ 領袖時間管理：四象限資源分配術]]
+> - [[Dictums/Leadership/effective-conversations|🌱 GROW 實戰：對話轉化為成果的咒語]]
+> - [[Dictums/Leadership/work-review-methodology|🛡️ 戰鬥復盤：記憶萃取與經驗值獲得]]
+
+> [!SCROLL] ⚔️ 職場生存 (Workplace Survival)
+> *職場站隊與晉升的生存法則：職業錨、目標符文與價值評估。*
+> - [[Dictums/Workplace/eight-types-of-employees|⚓ 職業錨：探索僕從的八種核心天賦]]
+> - [[Dictums/Workplace/managing-post-2000s-employees|🏔️ 管理新世代隨從：Z 世代的魔法契約]]
+> - [[Dictums/Workplace/strategic-anger-communication|⚖️ 憤怒的外交：戰術性情緒運用術式]]
+> - [[Dictums/Workplace/art-principles|🎨 ART 藝術：任務規劃的不可能三角]]
+> - [[Dictums/Workplace/company-worth-matrix|🏢 公司價值評估：4 維度 1 矩陣，判斷值不值得拼]]
+> - [[Dictums/Workplace/smart-principles|🎯 SMART 符文：精準目標的五重定義]]
+> - [[Dictums/Workplace/workplace-alliances|⚖️ 職場站隊的底層邏輯 — Junior 的生存與選擇框架]]
+> - [[Dictums/Workplace/saint-arrow-advancement|🏹 晉升高級冒險者的聖光之箭：提升你的冒險等級]]
 
 > [!COIN] 💰 鍊金術 (Finance Alchemy)
 > *個人財務管理、投資策略與風險控制的古老智慧。*

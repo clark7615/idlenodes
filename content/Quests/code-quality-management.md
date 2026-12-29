@@ -56,13 +56,13 @@ tags:
 *   **規則同步**：在網頁介面修正規則，所有守護者都會自動同步。
 
 > [!TIP] **進階召喚：Docker MCP 整合**
-> 在 [[Grimoires/docker-mcp-toolkit|Docker MCP 召喚術法]] 中安裝 SonarQube MCP server，讓你的 AI 使魔（如 Antigravity）也能直接讀取審判報告，協助修復。
+> 在 [[Grimoires/Backend/docker-mcp-toolkit|Docker MCP 召喚術法]] 中安裝 SonarQube MCP server，讓你的 AI 使魔（如 Antigravity）也能直接讀取審判報告，協助修復。
 
 ---
 
 ## 相關主題
 
 > 💡 **延伸閱讀**：
-> - 了解基礎容器技術？參考 [[Grimoires/docker-resource-limits|🐳 容器禁錮：資源限制方案]]
+> - 了解基礎容器技術？參考 [[Grimoires/Backend/docker-resource-limits|🐳 容器禁錮：資源限制方案]]
 > - 建立雲端圖床？參考 [[Quests/obsidian-image-hosting-gcp|雲端圖床召喚術：GCP & Cloud Run]]
 

@@ -42,7 +42,7 @@ tags:
 貿易站經濟透過以下奧術機制進行「減法」：
 
 - **預測咒式媒合**：取代傳統的中介商，將匹配流暢度最大化（如瞬移咒平台的路徑優化）。
-- **魔力接口開放**：透過 [[Grimoires/docker-mcp-toolkit|MCP Toolkit]] 等標準化架構，降低不同系統間的互通成本。
+- **魔力接口開放**：透過 [[Grimoires/Backend/docker-mcp-toolkit|MCP Toolkit]] 等標準化架構，降低不同系統間的互通成本。
 - **魔力資訊反饋循環**：利用魔力資訊回饋減少資訊不對稱，讓交易市集供需自動平衡。
 
 ### 奧術解讀
@@ -57,8 +57,8 @@ tags:
 
 將交易成本思維導入工會運作，能顯著優化管理效能：
 
-- **優化會議流暢度**：若會議成本（搜尋議題、協調時間）過高，請檢視 [[Dictums/efficient-meeting-methodology|高效會議法則]]，將其視為降低組織內部交易成本的實踐。
-- **改善跨部門協作**：針對常見的部門結界，可利用 [[Dictums/cross-department-project-obstacles|跨部門推進方法]]，建立共同協作的「信任協議」，減少不必要的協調成本。
+- **優化會議流暢度**：若會議成本（搜尋議題、協調時間）過高，請檢視 [[Dictums/Leadership/efficient-meeting-methodology|高效會議法則]]，將其視為降低組織內部交易成本的實踐。
+- **改善跨部門協作**：針對常見的部門結界，可利用 [[Dictums/Leadership/cross-department-project-obstacles|跨部門推進方法]]，建立共同協作的「信任協議」，減少不必要的協調成本。
 
 ### 奧術解讀
 
@@ -75,6 +75,6 @@ tags:
 ---
 
 > 💡 **進階延伸**：
-> - 了解組織中碎裂的需求與溝通成本？參考 [[Dictums/effective-conversations|高情商溝通術：精準對話模型]]
-> - 技術實踐：如何透過架構解耦降低系統層面的交易成本？參考 [[Grimoires/backend-csd-architecture|後端架構的解構與重組]]
-> - 專案管理的成本優化？參考 [[Dictums/scrum-agile-framework|Scrum 衝刺儀式：敏捷開發的策略法典]]
+> - 了解組織中碎裂的需求與溝通成本？參考 [[Dictums/Leadership/effective-conversations|高情商溝通術：精準對話模型]]
+> - 技術實踐：如何透過架構解耦降低系統層面的交易成本？參考 [[Grimoires/Backend/backend-csd-architecture|後端架構的解構與重組]]
+> - 專案管理的成本優化？參考 [[Dictums/Leadership/scrum-agile-framework|Scrum 衝刺儀式：敏捷開發的策略法典]]

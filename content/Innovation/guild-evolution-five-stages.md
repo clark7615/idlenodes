@@ -40,7 +40,7 @@ tags:
 
 ## 二、自我檢測奧術
 
-在執行 [[Dictums/work-review-methodology|工作復盤]] 時，我們可以將此階段模型作為評估維度：
+在執行 [[Dictums/Leadership/work-review-methodology|工作復盤]] 時，我們可以將此階段模型作為評估維度：
 
 1. **診斷現狀**：目前我們的冒險小隊或部門處於哪一個階段？
 2. **識別瓶頸**：阻礙我們邁向下一個階段的「組織文化」或「人力資本」缺陷是什麼？
@@ -67,4 +67,4 @@ tags:
 ---
 
 > 💡 **進階延伸**：
-> - 透過 [[Dictums/scrum-agile-framework|Scrum Agile 框架]] 建立高頻迭代的文化，是支持進入第五階段的重要基礎
+> - 透過 [[Dictums/Leadership/scrum-agile-framework|Scrum Agile 框架]] 建立高頻迭代的文化，是支持進入第五階段的重要基礎
